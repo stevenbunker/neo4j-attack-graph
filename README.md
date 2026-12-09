@@ -1,0 +1,2 @@
+# Neo4j Attack Graph
+Docker image for visualizing sample data provided in [this neo4j article](https://neo4j.com/blog/developer/how-to-bolster-your-cybersecurity/). The sample data provided will not import until you've modified the headers using ./scripts/header_helper.py

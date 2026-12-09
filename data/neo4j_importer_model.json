@@ -1,0 +1,6599 @@
+{
+  "version": "2.3.0",
+  "visualisation": {
+    "nodes": [
+      {
+        "id": "n:1",
+        "position": {
+          "x": -364.86025038928454,
+          "y": -226.7760682485187
+        }
+      },
+      {
+        "id": "n:2",
+        "position": {
+          "x": 46.864604454354534,
+          "y": -300.7145452487749
+        }
+      },
+      {
+        "id": "n:3",
+        "position": {
+          "x": -369.058760078042,
+          "y": 141.570159289196
+        }
+      },
+      {
+        "id": "n:4",
+        "position": {
+          "x": -38.077491119163064,
+          "y": 197.221877078742
+        }
+      },
+      {
+        "id": "n:5",
+        "position": {
+          "x": 185.50572596515337,
+          "y": -165.00246151637327
+        }
+      },
+      {
+        "id": "n:6",
+        "position": {
+          "x": -53.699025937281235,
+          "y": -191.36380152194766
+        }
+      },
+      {
+        "id": "n:7",
+        "position": {
+          "x": -491.10200084459024,
+          "y": 319.26511784529026
+        }
+      }
+    ]
+  },
+  "dataModel": {
+    "version": "2.3.0",
+    "graphSchemaRepresentation": {
+      "version": "1.0.0",
+      "graphSchema": {
+        "nodeLabels": [
+          {
+            "$id": "nl:1",
+            "token": "Container",
+            "properties": [
+              {
+                "$id": "p:1",
+                "token": "cluster",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:2",
+                "token": "isNamespaced",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:3",
+                "token": "pod",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:4",
+                "token": "hostNetwork",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:5",
+                "token": "ports",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:6",
+                "token": "storeID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:7",
+                "token": "runID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:8",
+                "token": "class",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:9",
+                "token": "app",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:10",
+                "token": "image",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:11",
+                "token": "capabilities",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:12",
+                "token": "privesc",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:13",
+                "token": "hostIpc",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:14",
+                "token": "team",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:15",
+                "token": "command",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:16",
+                "token": "runAsUser",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:17",
+                "token": "args",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:18",
+                "token": "privileged",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:19",
+                "token": "node",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:20",
+                "token": "service",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:21",
+                "token": "name",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:22",
+                "token": "namespace",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:23",
+                "token": "compromised",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:24",
+                "token": "hostPid",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:25",
+                "token": "id",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:26",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "nl:2",
+            "token": "Endpoint",
+            "properties": [
+              {
+                "$id": "p:27",
+                "token": "app",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:28",
+                "token": "cluster",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:29",
+                "token": "isNamespaced",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:30",
+                "token": "addresses",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:31",
+                "token": "serviceDns",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:32",
+                "token": "addressType",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:33",
+                "token": "team",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:34",
+                "token": "portName",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:35",
+                "token": "serviceEndpoint",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:36",
+                "token": "storeID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:37",
+                "token": "protocol",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:38",
+                "token": "exposure",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:39",
+                "token": "port",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:40",
+                "token": "service",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:41",
+                "token": "name",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:42",
+                "token": "namespace",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:43",
+                "token": "runID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:44",
+                "token": "compromised",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:45",
+                "token": "class",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:46",
+                "token": "id",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:47",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "nl:3",
+            "token": "Identity",
+            "properties": [
+              {
+                "$id": "p:48",
+                "token": "app",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:49",
+                "token": "cluster",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:50",
+                "token": "isNamespaced",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:51",
+                "token": "critical",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:52",
+                "token": "team",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:53",
+                "token": "storeID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:54",
+                "token": "type",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:55",
+                "token": "service",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:56",
+                "token": "name",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:57",
+                "token": "namespace",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:58",
+                "token": "runID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:59",
+                "token": "class",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:60",
+                "token": "id",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:61",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "nl:4",
+            "token": "Node",
+            "properties": [
+              {
+                "$id": "p:62",
+                "token": "app",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:63",
+                "token": "cluster",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:64",
+                "token": "isNamespaced",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:65",
+                "token": "critical",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:66",
+                "token": "team",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:67",
+                "token": "storeID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:68",
+                "token": "service",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:69",
+                "token": "name",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:70",
+                "token": "namespace",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:71",
+                "token": "runID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:72",
+                "token": "compromised",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:73",
+                "token": "class",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:74",
+                "token": "id",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:75",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "nl:5",
+            "token": "PermissionSet",
+            "properties": [
+              {
+                "$id": "p:76",
+                "token": "app",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:77",
+                "token": "cluster",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:78",
+                "token": "isNamespaced",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:79",
+                "token": "role",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:80",
+                "token": "critical",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:81",
+                "token": "roleBinding",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:82",
+                "token": "rules",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:83",
+                "token": "team",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:84",
+                "token": "storeID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:85",
+                "token": "service",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:86",
+                "token": "name",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:87",
+                "token": "namespace",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:88",
+                "token": "runID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:89",
+                "token": "class",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:90",
+                "token": "id",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:91",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "nl:6",
+            "token": "Pod",
+            "properties": [
+              {
+                "$id": "p:92",
+                "token": "app",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:93",
+                "token": "cluster",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:94",
+                "token": "isNamespaced",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:95",
+                "token": "critical",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:96",
+                "token": "serviceAccount",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:97",
+                "token": "team",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:98",
+                "token": "storeID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:99",
+                "token": "shareProcessNamespace",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:100",
+                "token": "node",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:101",
+                "token": "service",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:102",
+                "token": "name",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:103",
+                "token": "namespace",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:104",
+                "token": "runID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:105",
+                "token": "compromised",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:106",
+                "token": "class",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:107",
+                "token": "id",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:108",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "nl:7",
+            "token": "Volume",
+            "properties": [
+              {
+                "$id": "p:109",
+                "token": "app",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:110",
+                "token": "cluster",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:111",
+                "token": "isNamespaced",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:112",
+                "token": "mountPath",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:113",
+                "token": "team",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:114",
+                "token": "storeID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:115",
+                "token": "type",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:116",
+                "token": "readonly",
+                "type": {
+                  "type": "boolean"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:117",
+                "token": "service",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:118",
+                "token": "name",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:119",
+                "token": "namespace",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:120",
+                "token": "runID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:121",
+                "token": "class",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:122",
+                "token": "sourcePath",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:123",
+                "token": "id",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:124",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          }
+        ],
+        "relationshipTypes": [
+          {
+            "$id": "rt:12",
+            "token": "POD_CREATE",
+            "properties": [
+              {
+                "$id": "p:180",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:181",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:182",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:183",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:184",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:13",
+            "token": "POD_PATCH",
+            "properties": [
+              {
+                "$id": "p:185",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:186",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:187",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:188",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:189",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:14",
+            "token": "POD_EXEC",
+            "properties": [
+              {
+                "$id": "p:190",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:191",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:192",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:193",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:194",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:17",
+            "token": "EXPLOIT_HOST_TRAVERSE",
+            "properties": [
+              {
+                "$id": "p:205",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:206",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:207",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:208",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:209",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:18",
+            "token": "ROLE_BLIND",
+            "properties": [
+              {
+                "$id": "p:210",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:211",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:212",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:213",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:214",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:23",
+            "token": "SHARE_PS_NAMESPACE",
+            "properties": [
+              {
+                "$id": "p:235",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:236",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:237",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:238",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:239",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:1",
+            "token": "ENDPOINT_EXPLOIT",
+            "properties": [
+              {
+                "$id": "p:125",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:126",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:127",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:128",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:129",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:2",
+            "token": "CE_VAR_LOG_SYMLINK",
+            "properties": [
+              {
+                "$id": "p:130",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:131",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:132",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:133",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:134",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:3",
+            "token": "CE_UMH_CORE_PATTERN",
+            "properties": [
+              {
+                "$id": "p:135",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:136",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:137",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:138",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:139",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:4",
+            "token": "CE_SYS_PTRACE",
+            "properties": [
+              {
+                "$id": "p:140",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:141",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:142",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:143",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:144",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:5",
+            "token": "CE_PRIV_MOUNT",
+            "properties": [
+              {
+                "$id": "p:145",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:146",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:147",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:148",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:149",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:6",
+            "token": "CE_NSENTER",
+            "properties": [
+              {
+                "$id": "p:150",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:151",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:152",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:153",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:154",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:7",
+            "token": "CE_MODULE_LOAD",
+            "properties": [
+              {
+                "$id": "p:155",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:156",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:157",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:158",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:159",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:8",
+            "token": "VOLUME_DISCOVER",
+            "properties": [
+              {
+                "$id": "p:160",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:161",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:162",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:163",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:164",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:9",
+            "token": "IDENTITY_ASSUME",
+            "properties": [
+              {
+                "$id": "p:165",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:166",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:167",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:168",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:169",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:10",
+            "token": "EXPLOIT_HOST_READ",
+            "properties": [
+              {
+                "$id": "p:170",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:171",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:172",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:173",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:174",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:11",
+            "token": "EXPLOIT_HOST_WRITE",
+            "properties": [
+              {
+                "$id": "p:175",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:176",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:177",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:178",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:179",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:15",
+            "token": "TOKEN_STEAL",
+            "properties": [
+              {
+                "$id": "p:195",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:196",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:197",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:198",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:199",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:16",
+            "token": "IDENTITY_ASSUME",
+            "properties": [
+              {
+                "$id": "p:200",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:201",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:202",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:203",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:204",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:19",
+            "token": "POD_ATTACH",
+            "properties": [
+              {
+                "$id": "p:215",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:216",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:217",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:218",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:219",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:20",
+            "token": "VOLUME_ACCESS",
+            "properties": [
+              {
+                "$id": "p:220",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:221",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:222",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:223",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:224",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:21",
+            "token": "PERMISSION_DISCOVER",
+            "properties": [
+              {
+                "$id": "p:225",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:226",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:227",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:228",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:229",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          },
+          {
+            "$id": "rt:22",
+            "token": "CONTAINER_ATTACH",
+            "properties": [
+              {
+                "$id": "p:230",
+                "token": "from",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:231",
+                "token": "to",
+                "type": {
+                  "type": "integer"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:232",
+                "token": "attckTechniqueID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:233",
+                "token": "attckTacticID",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              },
+              {
+                "$id": "p:234",
+                "token": "label",
+                "type": {
+                  "type": "string"
+                },
+                "nullable": true
+              }
+            ]
+          }
+        ],
+        "nodeObjectTypes": [
+          {
+            "$id": "n:1",
+            "labels": [
+              {
+                "$ref": "#nl:1"
+              }
+            ]
+          },
+          {
+            "$id": "n:2",
+            "labels": [
+              {
+                "$ref": "#nl:2"
+              }
+            ]
+          },
+          {
+            "$id": "n:3",
+            "labels": [
+              {
+                "$ref": "#nl:3"
+              }
+            ]
+          },
+          {
+            "$id": "n:4",
+            "labels": [
+              {
+                "$ref": "#nl:4"
+              }
+            ]
+          },
+          {
+            "$id": "n:5",
+            "labels": [
+              {
+                "$ref": "#nl:5"
+              }
+            ]
+          },
+          {
+            "$id": "n:6",
+            "labels": [
+              {
+                "$ref": "#nl:6"
+              }
+            ]
+          },
+          {
+            "$id": "n:7",
+            "labels": [
+              {
+                "$ref": "#nl:7"
+              }
+            ]
+          }
+        ],
+        "relationshipObjectTypes": [
+          {
+            "$id": "r:12",
+            "type": {
+              "$ref": "#rt:12"
+            },
+            "from": {
+              "$ref": "#n:5"
+            },
+            "to": {
+              "$ref": "#n:5"
+            }
+          },
+          {
+            "$id": "r:13",
+            "type": {
+              "$ref": "#rt:13"
+            },
+            "from": {
+              "$ref": "#n:5"
+            },
+            "to": {
+              "$ref": "#n:5"
+            }
+          },
+          {
+            "$id": "r:14",
+            "type": {
+              "$ref": "#rt:14"
+            },
+            "from": {
+              "$ref": "#n:5"
+            },
+            "to": {
+              "$ref": "#n:5"
+            }
+          },
+          {
+            "$id": "r:17",
+            "type": {
+              "$ref": "#rt:17"
+            },
+            "from": {
+              "$ref": "#n:7"
+            },
+            "to": {
+              "$ref": "#n:7"
+            }
+          },
+          {
+            "$id": "r:18",
+            "type": {
+              "$ref": "#rt:18"
+            },
+            "from": {
+              "$ref": "#n:5"
+            },
+            "to": {
+              "$ref": "#n:5"
+            }
+          },
+          {
+            "$id": "r:23",
+            "type": {
+              "$ref": "#rt:23"
+            },
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:1"
+            }
+          },
+          {
+            "$id": "r:1",
+            "type": {
+              "$ref": "#rt:1"
+            },
+            "from": {
+              "$ref": "#n:2"
+            },
+            "to": {
+              "$ref": "#n:1"
+            }
+          },
+          {
+            "$id": "r:2",
+            "type": {
+              "$ref": "#rt:2"
+            },
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:4"
+            }
+          },
+          {
+            "$id": "r:3",
+            "type": {
+              "$ref": "#rt:3"
+            },
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:4"
+            }
+          },
+          {
+            "$id": "r:4",
+            "type": {
+              "$ref": "#rt:4"
+            },
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:4"
+            }
+          },
+          {
+            "$id": "r:5",
+            "type": {
+              "$ref": "#rt:5"
+            },
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:4"
+            }
+          },
+          {
+            "$id": "r:6",
+            "type": {
+              "$ref": "#rt:6"
+            },
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:4"
+            }
+          },
+          {
+            "$id": "r:7",
+            "type": {
+              "$ref": "#rt:7"
+            },
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:4"
+            }
+          },
+          {
+            "$id": "r:8",
+            "type": {
+              "$ref": "#rt:8"
+            },
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:7"
+            }
+          },
+          {
+            "$id": "r:9",
+            "type": {
+              "$ref": "#rt:9"
+            },
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:3"
+            }
+          },
+          {
+            "$id": "r:10",
+            "type": {
+              "$ref": "#rt:10"
+            },
+            "from": {
+              "$ref": "#n:7"
+            },
+            "to": {
+              "$ref": "#n:4"
+            }
+          },
+          {
+            "$id": "r:11",
+            "type": {
+              "$ref": "#rt:11"
+            },
+            "from": {
+              "$ref": "#n:7"
+            },
+            "to": {
+              "$ref": "#n:4"
+            }
+          },
+          {
+            "$id": "r:15",
+            "type": {
+              "$ref": "#rt:15"
+            },
+            "from": {
+              "$ref": "#n:7"
+            },
+            "to": {
+              "$ref": "#n:3"
+            }
+          },
+          {
+            "$id": "r:16",
+            "type": {
+              "$ref": "#rt:16"
+            },
+            "from": {
+              "$ref": "#n:4"
+            },
+            "to": {
+              "$ref": "#n:3"
+            }
+          },
+          {
+            "$id": "r:19",
+            "type": {
+              "$ref": "#rt:19"
+            },
+            "from": {
+              "$ref": "#n:4"
+            },
+            "to": {
+              "$ref": "#n:6"
+            }
+          },
+          {
+            "$id": "r:20",
+            "type": {
+              "$ref": "#rt:20"
+            },
+            "from": {
+              "$ref": "#n:4"
+            },
+            "to": {
+              "$ref": "#n:7"
+            }
+          },
+          {
+            "$id": "r:21",
+            "type": {
+              "$ref": "#rt:21"
+            },
+            "from": {
+              "$ref": "#n:3"
+            },
+            "to": {
+              "$ref": "#n:5"
+            }
+          },
+          {
+            "$id": "r:22",
+            "type": {
+              "$ref": "#rt:22"
+            },
+            "from": {
+              "$ref": "#n:6"
+            },
+            "to": {
+              "$ref": "#n:1"
+            }
+          }
+        ],
+        "constraints": [
+          {
+            "$id": "c:1",
+            "name": "id_Container_uniq",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:1"
+            },
+            "properties": [
+              {
+                "$ref": "#p:25"
+              }
+            ]
+          },
+          {
+            "$id": "c:2",
+            "name": "id_Endpoint_uniq",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:2"
+            },
+            "properties": [
+              {
+                "$ref": "#p:46"
+              }
+            ]
+          },
+          {
+            "$id": "c:3",
+            "name": "id_Identity_uniq",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:3"
+            },
+            "properties": [
+              {
+                "$ref": "#p:60"
+              }
+            ]
+          },
+          {
+            "$id": "c:4",
+            "name": "id_Node_uniq",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:4"
+            },
+            "properties": [
+              {
+                "$ref": "#p:74"
+              }
+            ]
+          },
+          {
+            "$id": "c:5",
+            "name": "id_PermissionSet_uniq",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:5"
+            },
+            "properties": [
+              {
+                "$ref": "#p:90"
+              }
+            ]
+          },
+          {
+            "$id": "c:6",
+            "name": "id_Pod_uniq",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:6"
+            },
+            "properties": [
+              {
+                "$ref": "#p:107"
+              }
+            ]
+          },
+          {
+            "$id": "c:7",
+            "name": "id_Volume_uniq",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:7"
+            },
+            "properties": [
+              {
+                "$ref": "#p:123"
+              }
+            ]
+          }
+        ],
+        "indexes": [
+          {
+            "$id": "i:1",
+            "name": "id_Container_uniq",
+            "indexType": "default",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:1"
+            },
+            "properties": [
+              {
+                "$ref": "#p:25"
+              }
+            ]
+          },
+          {
+            "$id": "i:2",
+            "name": "id_Endpoint_uniq",
+            "indexType": "default",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:2"
+            },
+            "properties": [
+              {
+                "$ref": "#p:46"
+              }
+            ]
+          },
+          {
+            "$id": "i:3",
+            "name": "id_Identity_uniq",
+            "indexType": "default",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:3"
+            },
+            "properties": [
+              {
+                "$ref": "#p:60"
+              }
+            ]
+          },
+          {
+            "$id": "i:4",
+            "name": "id_Node_uniq",
+            "indexType": "default",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:4"
+            },
+            "properties": [
+              {
+                "$ref": "#p:74"
+              }
+            ]
+          },
+          {
+            "$id": "i:5",
+            "name": "id_PermissionSet_uniq",
+            "indexType": "default",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:5"
+            },
+            "properties": [
+              {
+                "$ref": "#p:90"
+              }
+            ]
+          },
+          {
+            "$id": "i:6",
+            "name": "id_Pod_uniq",
+            "indexType": "default",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:6"
+            },
+            "properties": [
+              {
+                "$ref": "#p:107"
+              }
+            ]
+          },
+          {
+            "$id": "i:7",
+            "name": "id_Volume_uniq",
+            "indexType": "default",
+            "entityType": "node",
+            "nodeLabel": {
+              "$ref": "#nl:7"
+            },
+            "properties": [
+              {
+                "$ref": "#p:123"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "graphSchemaExtensionsRepresentation": {
+      "nodeKeyProperties": [
+        {
+          "node": {
+            "$ref": "#n:1"
+          },
+          "keyProperty": {
+            "$ref": "#p:25"
+          }
+        },
+        {
+          "node": {
+            "$ref": "#n:2"
+          },
+          "keyProperty": {
+            "$ref": "#p:46"
+          }
+        },
+        {
+          "node": {
+            "$ref": "#n:3"
+          },
+          "keyProperty": {
+            "$ref": "#p:60"
+          }
+        },
+        {
+          "node": {
+            "$ref": "#n:4"
+          },
+          "keyProperty": {
+            "$ref": "#p:74"
+          }
+        },
+        {
+          "node": {
+            "$ref": "#n:5"
+          },
+          "keyProperty": {
+            "$ref": "#p:90"
+          }
+        },
+        {
+          "node": {
+            "$ref": "#n:6"
+          },
+          "keyProperty": {
+            "$ref": "#p:107"
+          }
+        },
+        {
+          "node": {
+            "$ref": "#n:7"
+          },
+          "keyProperty": {
+            "$ref": "#p:123"
+          }
+        }
+      ]
+    },
+    "graphMappingRepresentation": {
+      "dataSourceSchema": {
+        "type": "local",
+        "tableSchemas": [
+          {
+            "name": "Container.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "cluster",
+                "sample": "kind-kubehound.test.local",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "isNamespaced",
+                "sample": "true",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "pod",
+                "sample": "coredns-674b8bbfcf-5sqqf",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "hostNetwork",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "ports",
+                "sample": "[53, 53, 9153]",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "storeID",
+                "sample": "686cdf53dce18c406e3d274e",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "runID",
+                "sample": "01jzmmdybqgekbn439fjdz6she",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "class",
+                "sample": "Container",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "app",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "image",
+                "sample": "registry.k8s.io/coredns/coredns:v1.12.0",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "capabilities",
+                "sample": "[NET_BIND_SERVICE]",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "privesc",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "hostIpc",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "team",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "command",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "runAsUser",
+                "sample": "0",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "args",
+                "sample": "[-conf, /etc/coredns/Corefile]",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "privileged",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "node",
+                "sample": "kubehound.test.local-control-plane",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "service",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "name",
+                "sample": "coredns",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "namespace",
+                "sample": "kube-system",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "compromised",
+                "sample": "0",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "hostPid",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "id",
+                "sample": "1900896",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "Container",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Endpoint.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "app",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "cluster",
+                "sample": "kind-kubehound.test.local",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "isNamespaced",
+                "sample": "true",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "addresses",
+                "sample": "[10.244.0.3]",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "serviceDns",
+                "sample": "kube-dns.kube-system",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "addressType",
+                "sample": "IPv4",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "team",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "portName",
+                "sample": "dns",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "serviceEndpoint",
+                "sample": "kube-dns",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "storeID",
+                "sample": "686cdf53dce18c406e3d26e2",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "protocol",
+                "sample": "UDP",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "exposure",
+                "sample": "3",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "port",
+                "sample": "53",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "service",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "name",
+                "sample": "kube-dns-pggqs::UDP::dns",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "namespace",
+                "sample": "kube-system",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "runID",
+                "sample": "01jzmmdybqgekbn439fjdz6she",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "compromised",
+                "sample": "0",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "class",
+                "sample": "Endpoint",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "id",
+                "sample": "1048624",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "Endpoint",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Identity.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "app",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "cluster",
+                "sample": "kind-kubehound.test.local",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "isNamespaced",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "critical",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "team",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "storeID",
+                "sample": "686cdf51dce18c406e3d25f8",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "type",
+                "sample": "User",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "service",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "name",
+                "sample": "user-rb-r-crb-cr-fail",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "namespace",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "runID",
+                "sample": "01jzmmdybqgekbn439fjdz6she",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "class",
+                "sample": "Identity",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "id",
+                "sample": "65584",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "Identity",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Node.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "app",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "cluster",
+                "sample": "kind-kubehound.test.local",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "isNamespaced",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "critical",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "team",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "storeID",
+                "sample": "686cdf53dce18c406e3d26e7",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "service",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "name",
+                "sample": "kubehound.test.local-worker2",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "namespace",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "runID",
+                "sample": "01jzmmdybqgekbn439fjdz6she",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "compromised",
+                "sample": "0",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "class",
+                "sample": "Node",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "id",
+                "sample": "1245536",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "Node",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "PermissionSet.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "app",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "cluster",
+                "sample": "kind-kubehound.test.local",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "isNamespaced",
+                "sample": "true",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "role",
+                "sample": "rolebind-rb-r-crb-cr-fail",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "critical",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "roleBinding",
+                "sample": "pod-bind-role-rb-r-crb-cr-fail-u",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "rules",
+                "sample": "[API(rbac.authorization.k8s.io)::R(clusterrolebindings)::N()::V(create), API(rbac.authorization.k8s....",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "team",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "storeID",
+                "sample": "686cdf51dce18c406e3d25f9",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "service",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "name",
+                "sample": "rolebind-rb-r-crb-cr-fail::pod-bind-role-rb-r-crb-cr-fail-u",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "namespace",
+                "sample": "default",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "runID",
+                "sample": "01jzmmdybqgekbn439fjdz6she",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "class",
+                "sample": "PermissionSet",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "id",
+                "sample": "527672",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "PermissionSet",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Pod.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "app",
+                "sample": "kubehound-edge-test",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "cluster",
+                "sample": "kind-kubehound.test.local",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "isNamespaced",
+                "sample": "true",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "critical",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "serviceAccount",
+                "sample": "default",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "team",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "storeID",
+                "sample": "686cdf53dce18c406e3d26e8",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "shareProcessNamespace",
+                "sample": "false",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "node",
+                "sample": "kubehound.test.local-worker2",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "service",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "name",
+                "sample": "control-pod",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "namespace",
+                "sample": "default",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "runID",
+                "sample": "01jzmmdybqgekbn439fjdz6she",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "compromised",
+                "sample": "0",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "class",
+                "sample": "Pod",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "id",
+                "sample": "1179696",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "Pod",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Volume.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "app",
+                "sample": "kubehound-edge-test",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "cluster",
+                "sample": "kind-kubehound.test.local",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "isNamespaced",
+                "sample": "true",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "mountPath",
+                "sample": "/hostssh/",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "team",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "storeID",
+                "sample": "686cdf53dce18c406e3d26f3",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "type",
+                "sample": "HostPath",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "readonly",
+                "sample": "true",
+                "recommendedType": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "name": "service",
+                "sample": "",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "name",
+                "sample": "host-ssh",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "namespace",
+                "sample": "default",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "runID",
+                "sample": "01jzmmdybqgekbn439fjdz6she",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "class",
+                "sample": "Volume",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "sourcePath",
+                "sample": "/root/.ssh",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "id",
+                "sample": "1902024",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "Volume",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Identity-PERMISSION_DISCOVER-PermissionSet.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "527672",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "65584",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1069",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0007",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "PERMISSION_DISCOVER (PermissionSet to Identity)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "PermissionSet-TOKEN_BRUTEFORCE-Identity.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "65736",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "262192",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1528",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0006",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "TOKEN_BRUTEFORCE (Identity to PermissionSet)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Endpoint-ENDPOINT_EXPLOIT-Container.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1900896",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1048624",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1210",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0008",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "ENDPOINT_EXPLOIT (Container to Endpoint)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Pod-CONTAINER_ATTACH-Container.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "853016",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1179696",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1609",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0002",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "CONTAINER_ATTACH (Container to Pod)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Container-CE_NSENTER-Node.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1245536",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1441840",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1611",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0004",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "CE_NSENTER (Node to Container)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Container-CE_MODULE_LOAD-Node.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1245536",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1441840",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1611",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0004",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "CE_MODULE_LOAD (Node to Container)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Container-CE_PRIV_MOUNT-Node.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1245536",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1441840",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1611",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0004",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "CE_PRIV_MOUNT (Node to Container)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Container-VOLUME_DISCOVER-Volume.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1902024",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1507376",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1613",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0007",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "VOLUME_DISCOVER (Volume to Container)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Container-IDENTITY_ASSUME-Identity.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "460568",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1572912",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1078",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0004",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "IDENTITY_ASSUME (Identity to Container)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Volume-TOKEN_STEAL-Identity.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "132632",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1703984",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0006",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1552",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "TOKEN_STEAL (Identity to Volume)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Volume-EXPLOIT_HOST_WRITE-Node.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1639960",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1900592",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0004",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1611",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "EXPLOIT_HOST_WRITE (Node to Volume)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "PermissionSet-POD_CREATE-PermissionSet.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "327880",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "327880",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0002",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1610",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "POD_CREATE (PermissionSet to PermissionSet)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "PermissionSet-POD_PATCH-PermissionSet.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "327880",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "327880",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0002",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1609",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "POD_PATCH (PermissionSet to PermissionSet)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "PermissionSet-POD_EXEC-PermissionSet.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "327880",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "327880",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1609",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0002",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "POD_EXEC (PermissionSet to PermissionSet)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "PermissionSet-POD_EXEC-Pod.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "721944",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "458952",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1609",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0002",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "POD_EXEC (Pod to PermissionSet)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "PermissionSet-TOKEN_LIST-Identity.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "131120",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "590024",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1528",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0006",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "TOKEN_LIST (Identity to PermissionSet)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Volume-EXPLOIT_HOST_TRAVERSE-Volume.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1180696",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "2031816",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0006",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1552",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "EXPLOIT_HOST_TRAVERSE (Volume to Volume)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "PermissionSet-ROLE_BIND-PermissionSet.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "132888",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "328032",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1078",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0004",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "ROLE_BIND (PermissionSet to PermissionSet)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Node-VOLUME_ACCESS-Volume.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1378072",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1180000",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0007",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1613",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "VOLUME_ACCESS (Volume to Node)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Node-IDENTITY_ASSUME-Identity.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "656192",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1180000",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1078",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0004",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "IDENTITY_ASSUME (Identity to Node)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Node-POD_ATTACH-Pod.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1508672",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1180000",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0002",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1609",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "POD_ATTACH (Pod to Node)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Container-CE_SYS_PTRACE-Node.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1245536",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1835360",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0004",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1611",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "CE_SYS_PTRACE (Node to Container)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Container-SHARE_PS_NAMESPACE-Container.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "2164248",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "984088",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1080",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0008",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "SHARE_PS_NAMESPACE (Container to Container)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Container-CE_UMH_CORE_PATTERN-Node.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1245536",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1967424",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0004",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1611",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "CE_UMH_CORE_PATTERN (Node to Container)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Volume-EXPLOIT_HOST_READ-Node.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1245536",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "1902024",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1611",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0004",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "EXPLOIT_HOST_READ (Node to Volume)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "PermissionSet-POD_PATCH-Pod.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "721944",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "394776",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0002",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1609",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "POD_PATCH (Pod to PermissionSet)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Container-CE_VAR_LOG_SYMLINK-Node.csv",
+            "expanded": false,
+            "fields": [
+              {
+                "name": "from",
+                "sample": "1245536",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "to",
+                "sample": "2035000",
+                "recommendedType": {
+                  "type": "integer"
+                }
+              },
+              {
+                "name": "attckTacticID",
+                "sample": "TA0006",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "attckTechniqueID",
+                "sample": "T1552",
+                "recommendedType": {
+                  "type": "string"
+                }
+              },
+              {
+                "name": "label",
+                "sample": "CE_VAR_LOG_SYMLINK (Node to Container)",
+                "recommendedType": {
+                  "type": "string"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "nodeMappings": [
+        {
+          "node": {
+            "$ref": "#n:1"
+          },
+          "tableName": "Container.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "cluster",
+              "property": {
+                "$ref": "#p:1"
+              }
+            },
+            {
+              "fieldName": "isNamespaced",
+              "property": {
+                "$ref": "#p:2"
+              }
+            },
+            {
+              "fieldName": "pod",
+              "property": {
+                "$ref": "#p:3"
+              }
+            },
+            {
+              "fieldName": "hostNetwork",
+              "property": {
+                "$ref": "#p:4"
+              }
+            },
+            {
+              "fieldName": "ports",
+              "property": {
+                "$ref": "#p:5"
+              }
+            },
+            {
+              "fieldName": "storeID",
+              "property": {
+                "$ref": "#p:6"
+              }
+            },
+            {
+              "fieldName": "runID",
+              "property": {
+                "$ref": "#p:7"
+              }
+            },
+            {
+              "fieldName": "class",
+              "property": {
+                "$ref": "#p:8"
+              }
+            },
+            {
+              "fieldName": "app",
+              "property": {
+                "$ref": "#p:9"
+              }
+            },
+            {
+              "fieldName": "image",
+              "property": {
+                "$ref": "#p:10"
+              }
+            },
+            {
+              "fieldName": "capabilities",
+              "property": {
+                "$ref": "#p:11"
+              }
+            },
+            {
+              "fieldName": "privesc",
+              "property": {
+                "$ref": "#p:12"
+              }
+            },
+            {
+              "fieldName": "hostIpc",
+              "property": {
+                "$ref": "#p:13"
+              }
+            },
+            {
+              "fieldName": "team",
+              "property": {
+                "$ref": "#p:14"
+              }
+            },
+            {
+              "fieldName": "command",
+              "property": {
+                "$ref": "#p:15"
+              }
+            },
+            {
+              "fieldName": "runAsUser",
+              "property": {
+                "$ref": "#p:16"
+              }
+            },
+            {
+              "fieldName": "args",
+              "property": {
+                "$ref": "#p:17"
+              }
+            },
+            {
+              "fieldName": "privileged",
+              "property": {
+                "$ref": "#p:18"
+              }
+            },
+            {
+              "fieldName": "node",
+              "property": {
+                "$ref": "#p:19"
+              }
+            },
+            {
+              "fieldName": "service",
+              "property": {
+                "$ref": "#p:20"
+              }
+            },
+            {
+              "fieldName": "name",
+              "property": {
+                "$ref": "#p:21"
+              }
+            },
+            {
+              "fieldName": "namespace",
+              "property": {
+                "$ref": "#p:22"
+              }
+            },
+            {
+              "fieldName": "compromised",
+              "property": {
+                "$ref": "#p:23"
+              }
+            },
+            {
+              "fieldName": "hostPid",
+              "property": {
+                "$ref": "#p:24"
+              }
+            },
+            {
+              "fieldName": "id",
+              "property": {
+                "$ref": "#p:25"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:26"
+              }
+            }
+          ]
+        },
+        {
+          "node": {
+            "$ref": "#n:2"
+          },
+          "tableName": "Endpoint.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "app",
+              "property": {
+                "$ref": "#p:27"
+              }
+            },
+            {
+              "fieldName": "cluster",
+              "property": {
+                "$ref": "#p:28"
+              }
+            },
+            {
+              "fieldName": "isNamespaced",
+              "property": {
+                "$ref": "#p:29"
+              }
+            },
+            {
+              "fieldName": "addresses",
+              "property": {
+                "$ref": "#p:30"
+              }
+            },
+            {
+              "fieldName": "serviceDns",
+              "property": {
+                "$ref": "#p:31"
+              }
+            },
+            {
+              "fieldName": "addressType",
+              "property": {
+                "$ref": "#p:32"
+              }
+            },
+            {
+              "fieldName": "team",
+              "property": {
+                "$ref": "#p:33"
+              }
+            },
+            {
+              "fieldName": "portName",
+              "property": {
+                "$ref": "#p:34"
+              }
+            },
+            {
+              "fieldName": "serviceEndpoint",
+              "property": {
+                "$ref": "#p:35"
+              }
+            },
+            {
+              "fieldName": "storeID",
+              "property": {
+                "$ref": "#p:36"
+              }
+            },
+            {
+              "fieldName": "protocol",
+              "property": {
+                "$ref": "#p:37"
+              }
+            },
+            {
+              "fieldName": "exposure",
+              "property": {
+                "$ref": "#p:38"
+              }
+            },
+            {
+              "fieldName": "port",
+              "property": {
+                "$ref": "#p:39"
+              }
+            },
+            {
+              "fieldName": "service",
+              "property": {
+                "$ref": "#p:40"
+              }
+            },
+            {
+              "fieldName": "name",
+              "property": {
+                "$ref": "#p:41"
+              }
+            },
+            {
+              "fieldName": "namespace",
+              "property": {
+                "$ref": "#p:42"
+              }
+            },
+            {
+              "fieldName": "runID",
+              "property": {
+                "$ref": "#p:43"
+              }
+            },
+            {
+              "fieldName": "compromised",
+              "property": {
+                "$ref": "#p:44"
+              }
+            },
+            {
+              "fieldName": "class",
+              "property": {
+                "$ref": "#p:45"
+              }
+            },
+            {
+              "fieldName": "id",
+              "property": {
+                "$ref": "#p:46"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:47"
+              }
+            }
+          ]
+        },
+        {
+          "node": {
+            "$ref": "#n:3"
+          },
+          "tableName": "Identity.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "app",
+              "property": {
+                "$ref": "#p:48"
+              }
+            },
+            {
+              "fieldName": "cluster",
+              "property": {
+                "$ref": "#p:49"
+              }
+            },
+            {
+              "fieldName": "isNamespaced",
+              "property": {
+                "$ref": "#p:50"
+              }
+            },
+            {
+              "fieldName": "critical",
+              "property": {
+                "$ref": "#p:51"
+              }
+            },
+            {
+              "fieldName": "team",
+              "property": {
+                "$ref": "#p:52"
+              }
+            },
+            {
+              "fieldName": "storeID",
+              "property": {
+                "$ref": "#p:53"
+              }
+            },
+            {
+              "fieldName": "type",
+              "property": {
+                "$ref": "#p:54"
+              }
+            },
+            {
+              "fieldName": "service",
+              "property": {
+                "$ref": "#p:55"
+              }
+            },
+            {
+              "fieldName": "name",
+              "property": {
+                "$ref": "#p:56"
+              }
+            },
+            {
+              "fieldName": "namespace",
+              "property": {
+                "$ref": "#p:57"
+              }
+            },
+            {
+              "fieldName": "runID",
+              "property": {
+                "$ref": "#p:58"
+              }
+            },
+            {
+              "fieldName": "class",
+              "property": {
+                "$ref": "#p:59"
+              }
+            },
+            {
+              "fieldName": "id",
+              "property": {
+                "$ref": "#p:60"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:61"
+              }
+            }
+          ]
+        },
+        {
+          "node": {
+            "$ref": "#n:4"
+          },
+          "tableName": "Node.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "app",
+              "property": {
+                "$ref": "#p:62"
+              }
+            },
+            {
+              "fieldName": "cluster",
+              "property": {
+                "$ref": "#p:63"
+              }
+            },
+            {
+              "fieldName": "isNamespaced",
+              "property": {
+                "$ref": "#p:64"
+              }
+            },
+            {
+              "fieldName": "critical",
+              "property": {
+                "$ref": "#p:65"
+              }
+            },
+            {
+              "fieldName": "team",
+              "property": {
+                "$ref": "#p:66"
+              }
+            },
+            {
+              "fieldName": "storeID",
+              "property": {
+                "$ref": "#p:67"
+              }
+            },
+            {
+              "fieldName": "service",
+              "property": {
+                "$ref": "#p:68"
+              }
+            },
+            {
+              "fieldName": "name",
+              "property": {
+                "$ref": "#p:69"
+              }
+            },
+            {
+              "fieldName": "namespace",
+              "property": {
+                "$ref": "#p:70"
+              }
+            },
+            {
+              "fieldName": "runID",
+              "property": {
+                "$ref": "#p:71"
+              }
+            },
+            {
+              "fieldName": "compromised",
+              "property": {
+                "$ref": "#p:72"
+              }
+            },
+            {
+              "fieldName": "class",
+              "property": {
+                "$ref": "#p:73"
+              }
+            },
+            {
+              "fieldName": "id",
+              "property": {
+                "$ref": "#p:74"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:75"
+              }
+            }
+          ]
+        },
+        {
+          "node": {
+            "$ref": "#n:5"
+          },
+          "tableName": "PermissionSet.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "app",
+              "property": {
+                "$ref": "#p:76"
+              }
+            },
+            {
+              "fieldName": "cluster",
+              "property": {
+                "$ref": "#p:77"
+              }
+            },
+            {
+              "fieldName": "isNamespaced",
+              "property": {
+                "$ref": "#p:78"
+              }
+            },
+            {
+              "fieldName": "role",
+              "property": {
+                "$ref": "#p:79"
+              }
+            },
+            {
+              "fieldName": "critical",
+              "property": {
+                "$ref": "#p:80"
+              }
+            },
+            {
+              "fieldName": "roleBinding",
+              "property": {
+                "$ref": "#p:81"
+              }
+            },
+            {
+              "fieldName": "rules",
+              "property": {
+                "$ref": "#p:82"
+              }
+            },
+            {
+              "fieldName": "team",
+              "property": {
+                "$ref": "#p:83"
+              }
+            },
+            {
+              "fieldName": "storeID",
+              "property": {
+                "$ref": "#p:84"
+              }
+            },
+            {
+              "fieldName": "service",
+              "property": {
+                "$ref": "#p:85"
+              }
+            },
+            {
+              "fieldName": "name",
+              "property": {
+                "$ref": "#p:86"
+              }
+            },
+            {
+              "fieldName": "namespace",
+              "property": {
+                "$ref": "#p:87"
+              }
+            },
+            {
+              "fieldName": "runID",
+              "property": {
+                "$ref": "#p:88"
+              }
+            },
+            {
+              "fieldName": "class",
+              "property": {
+                "$ref": "#p:89"
+              }
+            },
+            {
+              "fieldName": "id",
+              "property": {
+                "$ref": "#p:90"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:91"
+              }
+            }
+          ]
+        },
+        {
+          "node": {
+            "$ref": "#n:6"
+          },
+          "tableName": "Pod.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "app",
+              "property": {
+                "$ref": "#p:92"
+              }
+            },
+            {
+              "fieldName": "cluster",
+              "property": {
+                "$ref": "#p:93"
+              }
+            },
+            {
+              "fieldName": "isNamespaced",
+              "property": {
+                "$ref": "#p:94"
+              }
+            },
+            {
+              "fieldName": "critical",
+              "property": {
+                "$ref": "#p:95"
+              }
+            },
+            {
+              "fieldName": "serviceAccount",
+              "property": {
+                "$ref": "#p:96"
+              }
+            },
+            {
+              "fieldName": "team",
+              "property": {
+                "$ref": "#p:97"
+              }
+            },
+            {
+              "fieldName": "storeID",
+              "property": {
+                "$ref": "#p:98"
+              }
+            },
+            {
+              "fieldName": "shareProcessNamespace",
+              "property": {
+                "$ref": "#p:99"
+              }
+            },
+            {
+              "fieldName": "node",
+              "property": {
+                "$ref": "#p:100"
+              }
+            },
+            {
+              "fieldName": "service",
+              "property": {
+                "$ref": "#p:101"
+              }
+            },
+            {
+              "fieldName": "name",
+              "property": {
+                "$ref": "#p:102"
+              }
+            },
+            {
+              "fieldName": "namespace",
+              "property": {
+                "$ref": "#p:103"
+              }
+            },
+            {
+              "fieldName": "runID",
+              "property": {
+                "$ref": "#p:104"
+              }
+            },
+            {
+              "fieldName": "compromised",
+              "property": {
+                "$ref": "#p:105"
+              }
+            },
+            {
+              "fieldName": "class",
+              "property": {
+                "$ref": "#p:106"
+              }
+            },
+            {
+              "fieldName": "id",
+              "property": {
+                "$ref": "#p:107"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:108"
+              }
+            }
+          ]
+        },
+        {
+          "node": {
+            "$ref": "#n:7"
+          },
+          "tableName": "Volume.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "app",
+              "property": {
+                "$ref": "#p:109"
+              }
+            },
+            {
+              "fieldName": "cluster",
+              "property": {
+                "$ref": "#p:110"
+              }
+            },
+            {
+              "fieldName": "isNamespaced",
+              "property": {
+                "$ref": "#p:111"
+              }
+            },
+            {
+              "fieldName": "mountPath",
+              "property": {
+                "$ref": "#p:112"
+              }
+            },
+            {
+              "fieldName": "team",
+              "property": {
+                "$ref": "#p:113"
+              }
+            },
+            {
+              "fieldName": "storeID",
+              "property": {
+                "$ref": "#p:114"
+              }
+            },
+            {
+              "fieldName": "type",
+              "property": {
+                "$ref": "#p:115"
+              }
+            },
+            {
+              "fieldName": "readonly",
+              "property": {
+                "$ref": "#p:116"
+              }
+            },
+            {
+              "fieldName": "service",
+              "property": {
+                "$ref": "#p:117"
+              }
+            },
+            {
+              "fieldName": "name",
+              "property": {
+                "$ref": "#p:118"
+              }
+            },
+            {
+              "fieldName": "namespace",
+              "property": {
+                "$ref": "#p:119"
+              }
+            },
+            {
+              "fieldName": "runID",
+              "property": {
+                "$ref": "#p:120"
+              }
+            },
+            {
+              "fieldName": "class",
+              "property": {
+                "$ref": "#p:121"
+              }
+            },
+            {
+              "fieldName": "sourcePath",
+              "property": {
+                "$ref": "#p:122"
+              }
+            },
+            {
+              "fieldName": "id",
+              "property": {
+                "$ref": "#p:123"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:124"
+              }
+            }
+          ]
+        }
+      ],
+      "relationshipMappings": [
+        {
+          "relationship": {
+            "$ref": "#r:12"
+          },
+          "tableName": "PermissionSet-POD_CREATE-PermissionSet.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:180"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:181"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:182"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:183"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:184"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "from"
+          },
+          "toMapping": {
+            "fieldName": "to"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:13"
+          },
+          "tableName": "PermissionSet-POD_PATCH-PermissionSet.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:185"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:186"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:187"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:188"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:189"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "from"
+          },
+          "toMapping": {
+            "fieldName": "to"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:14"
+          },
+          "tableName": "PermissionSet-POD_EXEC-PermissionSet.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:190"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:191"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:192"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:193"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:194"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "from"
+          },
+          "toMapping": {
+            "fieldName": "to"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:17"
+          },
+          "tableName": "Volume-EXPLOIT_HOST_TRAVERSE-Volume.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:205"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:206"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:207"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:208"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:209"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "from"
+          },
+          "toMapping": {
+            "fieldName": "to"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:18"
+          },
+          "tableName": "PermissionSet-ROLE_BIND-PermissionSet.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:210"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:211"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:212"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:213"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:214"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "from"
+          },
+          "toMapping": {
+            "fieldName": "to"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:23"
+          },
+          "tableName": "Container-SHARE_PS_NAMESPACE-Container.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:235"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:236"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:237"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:238"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:239"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "from"
+          },
+          "toMapping": {
+            "fieldName": "to"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:1"
+          },
+          "tableName": "Endpoint-ENDPOINT_EXPLOIT-Container.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:125"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:126"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:127"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:128"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:129"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:2"
+          },
+          "tableName": "Container-CE_VAR_LOG_SYMLINK-Node.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:130"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:131"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:132"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:133"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:134"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:3"
+          },
+          "tableName": "Container-CE_UMH_CORE_PATTERN-Node.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:135"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:136"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:137"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:138"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:139"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:4"
+          },
+          "tableName": "Container-CE_SYS_PTRACE-Node.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:140"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:141"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:142"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:143"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:144"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:5"
+          },
+          "tableName": "Container-CE_PRIV_MOUNT-Node.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:145"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:146"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:147"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:148"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:149"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:6"
+          },
+          "tableName": "Container-CE_NSENTER-Node.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:150"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:151"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:152"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:153"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:154"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:7"
+          },
+          "tableName": "Container-CE_MODULE_LOAD-Node.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:155"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:156"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:157"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:158"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:159"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:8"
+          },
+          "tableName": "Container-VOLUME_DISCOVER-Volume.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:160"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:161"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:162"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:163"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:164"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:9"
+          },
+          "tableName": "Container-IDENTITY_ASSUME-Identity.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:165"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:166"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:167"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:168"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:169"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:10"
+          },
+          "tableName": "Volume-EXPLOIT_HOST_READ-Node.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:170"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:171"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:172"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:173"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:174"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:11"
+          },
+          "tableName": "Volume-EXPLOIT_HOST_WRITE-Node.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:175"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:176"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:177"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:178"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:179"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:15"
+          },
+          "tableName": "Volume-TOKEN_STEAL-Identity.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:195"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:196"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:197"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:198"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:199"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:16"
+          },
+          "tableName": "Node-IDENTITY_ASSUME-Identity.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:200"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:201"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:202"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:203"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:204"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:19"
+          },
+          "tableName": "Node-POD_ATTACH-Pod.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:215"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:216"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:217"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:218"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:219"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:20"
+          },
+          "tableName": "Node-VOLUME_ACCESS-Volume.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:220"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:221"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:222"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:223"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:224"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:21"
+          },
+          "tableName": "Identity-PERMISSION_DISCOVER-PermissionSet.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:225"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:226"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:227"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:228"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:229"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        },
+        {
+          "relationship": {
+            "$ref": "#r:22"
+          },
+          "tableName": "Pod-CONTAINER_ATTACH-Container.csv",
+          "propertyMappings": [
+            {
+              "fieldName": "from",
+              "property": {
+                "$ref": "#p:230"
+              }
+            },
+            {
+              "fieldName": "to",
+              "property": {
+                "$ref": "#p:231"
+              }
+            },
+            {
+              "fieldName": "attckTechniqueID",
+              "property": {
+                "$ref": "#p:232"
+              }
+            },
+            {
+              "fieldName": "attckTacticID",
+              "property": {
+                "$ref": "#p:233"
+              }
+            },
+            {
+              "fieldName": "label",
+              "property": {
+                "$ref": "#p:234"
+              }
+            }
+          ],
+          "fromMapping": {
+            "fieldName": "to"
+          },
+          "toMapping": {
+            "fieldName": "from"
+          }
+        }
+      ]
+    },
+    "configurations": {
+      "idsToIgnore": []
+    }
+  }
+}

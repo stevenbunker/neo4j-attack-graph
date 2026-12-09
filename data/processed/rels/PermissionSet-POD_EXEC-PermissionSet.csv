@@ -1,0 +1,3 @@
+from:START_ID(PermissionSet),to:END_ID(PermissionSet),attckTechniqueID,attckTacticID,label:TYPE
+327880,327880,T1609,TA0002,POD_EXEC
+132416,132416,T1609,TA0002,POD_EXEC

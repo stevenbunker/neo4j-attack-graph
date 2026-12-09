@@ -1,0 +1,12 @@
+services:
+  neo4j:
+    build: .
+    image: attack_graph
+    ports:
+      - 7474:7474
+      - 7687:7687
+    volumes:
+      - attack_graph_data:/data
+
+volumes:
+  attack_graph_data:

@@ -1,0 +1,2 @@
+from:START_ID(Node),to:END_ID(Container),attckTacticID,attckTechniqueID,label:TYPE
+1245536,1835360,TA0004,T1611,CE_SYS_PTRACE
