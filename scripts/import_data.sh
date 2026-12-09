@@ -2,7 +2,7 @@ SRC_DIR=${1:-"./data/processed"}
 DATABASE=${2:-neo4j}
 
 NODE_DIR="$SRC_DIR"/nodes
-RELS_DIR="$SRC_DIR"/rels
+RELS_DIR="$SRC_DIR"/relationships
 
 if [ ! -d "$SRC_DIR" ]; then
     echo "$SRC_DIR does not exist"

@@ -55,7 +55,7 @@ def get_node_headers(file_name:str, df:pd.DataFrame)->list:
 def main(file_path:Path=data_dir):
 
     nodes_path:Path = data_dir / "processed" / "nodes"
-    rels_path:Path = data_dir / "processed" / "rels"
+    rels_path:Path = data_dir / "processed" / "relationships"
 
     nodes_path.mkdir(parents=True, exist_ok=True)
     rels_path.mkdir(parents=True, exist_ok=True)
