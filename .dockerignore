@@ -2,5 +2,3 @@
 **/.DS_Store
 venv
 *.py
-data_format
-data_format_split
